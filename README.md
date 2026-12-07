@@ -9,10 +9,15 @@
 
 A fast & minmul proufourmence first UI library build on opengl and C for C/C++ applications
 
+## FAST, like realy fast
+it get like 900+ FPS on a 8~ years old laptop,
 
+and 2500+ FPS on a Ryzen5500U integrated gpu
+
+prety good optmazation right here
 ## Depdences
 - GLFW
-- opengl
+- GPU sepurt opengl 3.3+ core 
 
 i realy try to minmize depedences, that is what i came with
 

@@ -117,7 +117,7 @@ int main()<%
 	
 	
 	TickInit(window);
-	//glfwSwapInterval(0);
+	glfwSwapInterval(0);
 	
 	
 
@@ -156,9 +156,9 @@ int main()<%
 	
 	double tflf = glfwGetTime ();
 	TextBoxData tbd;
-	InitTextBoxData(&tbd, 0);
-	
 	TextBoxData tbd2;
+	
+	InitTextBoxData(&tbd, 0);
 	InitTextBoxData(&tbd2, 0);
 
 
@@ -209,7 +209,7 @@ int main()<%
 		
 		DrawLine((Vec2f){200.0f,200.0f}, (Vec2f){x,y}, 20.0,(Vec4c){255,255,255,20});
 		
-		DrawText("the fast quick fox jump over the lazy slow\n--> ** dog **, or is it ? é?", 300, 200,(Vec4c){255,255,255,animation});
+		DrawText("the fast quick fox jump over the lazy slow\n--> ** dog **, or is it ? é? ", 300, 200,(Vec4c){255,255,255,animation});
 		ReloadTexture(&animatedTextutr, image,300 , 250, 4);
 		char butnflags = Button("Button\nThis is a hello world button\nor is it?", x, y,0,200);
 
@@ -230,7 +230,7 @@ int main()<%
 
 		TextBox( 20, 20,200,0, &tbd);
 		
-		TextBox( 20, 60,200,0, &tbd2);
+		TextBox( 20, 80,200,0, &tbd2);
 
 		CheckBox("Check Box Bora Broa Broa .", 20, 300, (char*)&check);
 		
