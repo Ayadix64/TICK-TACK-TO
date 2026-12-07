@@ -12,10 +12,10 @@
 #define TEXTBOX_ERR_NOTALLOWED 0xf
 #define TEXTBOX_ERR_NOTINITED  0xff
 typedef struct {
-	char EnableNumbers:1;
-	char EnbleCharctures:1;
-	char Password:1;
-	char Inited: 1;
+	unsigned char EnableNumbers:1;
+	unsigned char EnbleCharctures:1;
+	unsigned char Password:1;
+	unsigned char Inited: 1;
 } TickTextBoxFlags;
 
 typedef struct {

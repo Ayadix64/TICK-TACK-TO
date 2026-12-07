@@ -190,9 +190,7 @@ u32 GetLastKey(){
 
 
 char GetKeyPressed(u32 k){
-	GetKeyPressed_ctx(k,&g_defaultContext);	
-
-	return 0;
+	return GetKeyPressed_ctx(k,&g_defaultContext);	
 }
 
 char GetKeyPressed_ctx(u32 k,TickContext* ctx)//is it ugly?will...
@@ -202,7 +200,6 @@ char GetKeyPressed_ctx(u32 k,TickContext* ctx)//is it ugly?will...
 	}
 
 	char ret = 0;
-	
 	
 	if(k!=ctx->lastKeyPress){
 		ctx->lastKeyPress=k;

@@ -89,7 +89,7 @@ MessageCallback( GLenum source,
 }
 
 int abs(int val){
-	return val & ~(1<<31);
+	return val>0?val:-val;
 }
 
 
@@ -162,7 +162,7 @@ int main()<%
 	InitTextBoxData(&tbd2, 0);
 
 
-	tbd.flags.EnbleCharctures=false;
+	//tbd.flags.EnbleCharctures=false;
 	char FPS[100];
 	bool check;
 	float slid = 0.0f;
